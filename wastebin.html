@@ -1,12 +1,47 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Data waster - Upload Endpoint</title>
+  <title>Data Waster — Upload Endpoint</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #000000;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 24px;
+    }
+    .card {
+      max-width: 440px;
+      padding: 28px 32px;
+      border-radius: 16px;
+      background: #060709;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      text-align: center;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.4rem; }
+    p { margin: 0 0 18px; color: #94a3b8; font-size: 0.95rem; line-height: 1.5; }
+    a {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0ea5e9, #059669);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>Welcome to the wastebin!</h1>
-  <p>This is a simple page that accepts data uploads.</p>
+  <div class="card">
+    <h1>Data Waster Upload Endpoint</h1>
+    <p>This static endpoint accepts incoming upload traffic from Data Waster. Maintained by Ajay Kamble.</p>
+    <a href="./index.html">Back to Dashboard</a>
+  </div>
 </body>
 </html>
