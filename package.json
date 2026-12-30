@@ -1,17 +1,19 @@
 {
   "name": "data-waster",
-  "version": "1.0.0",
-  "description": "The fastest and the most efficient way to waste your valuable mobile data",
-  "main": ".js",
+  "version": "2.0.0",
+  "description": "A fast, modern bandwidth stress tester and data consumer with real-time throughput telemetry",
+  "main": "digitalWaste.js",
   "scripts": {
     "start": "node generate.js"
   },
   "keywords": [
+    "bandwidth",
     "entropy",
     "testing",
-    "data",
+    "data-waster",
+    "network",
     "random"
   ],
-  "author": "hletrd",
+  "author": "Ajay Kamble",
   "license": "MIT"
 }

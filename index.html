@@ -1,82 +1,36 @@
 <!doctype html>
-<html>
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Data waster</title>
+  <title>Data Waster — Bandwidth Stress Tester &amp; Traffic Generator</title>
 
-  <meta name="title" content="Data waster - waste your data">
-  <meta name="description" content="The fastest and the most efficient way to waste your valuable mobile data">
-  <meta name="keywords" content="network usage, download speed, upload speed, network performance">
-  <meta name="author" content="HLETRD">
+  <meta name="title" content="Data Waster — Bandwidth Stress Tester &amp; Traffic Generator">
+  <meta name="description" content="A fast, modern, high-efficiency tool to consume mobile or broadband data with real-time throughput telemetry and live charts.">
+  <meta name="keywords" content="data waster, network usage, bandwidth test, download speed, upload speed, network performance, mobile data">
+  <meta name="author" content="Ajay Kamble">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://hletrd.github.io/data-waster/">
+  <meta name="theme-color" content="#000000" id="themeColorMeta">
+  <link rel="canonical" href="https://ajaykamble-0.github.io/data-waster/">
 
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://hletrd.github.io/data-waster/">
-  <meta property="og:title" content="Data waster - waste your data">
-  <meta property="og:description" content="The fastest and the most efficient way to waste your valuable mobile data">
-  <meta property="og:image" content="https://hletrd.github.io/data-waster/og-image.jpg">
-  <meta property="og:site_name" content="Data waster">
+  <meta property="og:url" content="https://ajaykamble-0.github.io/data-waster/">
+  <meta property="og:title" content="Data Waster — Bandwidth Stress Tester">
+  <meta property="og:description" content="A fast, modern, high-efficiency tool to consume mobile or broadband data with real-time throughput telemetry and live charts.">
+  <meta property="og:site_name" content="Data Waster">
 
   <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://hletrd.github.io/data-waster/">
-  <meta property="twitter:title" content="Data waster - waste your data">
-  <meta property="twitter:description" content="The fastest and the most efficient way to waste your valuable mobile data">
-  <meta property="twitter:image" content="https://hletrd.github.io/data-waster/og-image.jpg">
+  <meta property="twitter:url" content="https://ajaykamble-0.github.io/data-waster/">
+  <meta property="twitter:title" content="Data Waster — Bandwidth Stress Tester">
+  <meta property="twitter:description" content="A fast, modern, high-efficiency tool to consume mobile or broadband data with real-time throughput telemetry and live charts.">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300d4ff'/%3E%3Cstop offset='100%25' stop-color='%2300e68a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23000000'/%3E%3Cpath d='M10 34h10l6-16 10 32 7-20 4 4h7' fill='none' stroke='url(%23g)' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
-  <style>
-    .value-number {
-      font-weight: 700 !important;
-    }
-    .form-range {
-      width: 100%;
-    }
-    .form-range::-webkit-slider-thumb {
-      cursor: pointer;
-    }
-    .form-control {
-      text-align: right;
-    }
-    #uploadProgress, #downloadProgress {
-      height: 5px;
-      transition: width 0.1s ease;
-    }
-    @media (max-width: 768px) {
-      #title {
-        font-size: 2.5rem;
-      }
-    }
-    @media (prefers-color-scheme: dark) {
-      body {
-        background-color: #121212;
-        color: #e1e1e1;
-      }
-      .bg-body-tertiary {
-        background-color: #242424 !important;
-      }
-      .text-body-secondary {
-        color: #adb5bd !important;
-      }
-      .form-control {
-        background-color: #333;
-        color: #e1e1e1;
-        border-color: #444;
-      }
-      .form-control:focus {
-        background-color: #333;
-        color: #e1e1e1;
-      }
-      .border-top {
-        border-color: #444 !important;
-      }
-      .text-muted {
-        color: #adb5bd !important;
-      }
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
 
   <script src="./digitalWaste.js" defer></script>
   <script src="./app.js" defer></script>
@@ -85,9 +39,9 @@
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "Data waster",
-      "url": "https://hletrd.github.io/data-waster/",
-      "description": "The fastest and the most efficient way to waste your valuable mobile data",
+      "name": "Data Waster",
+      "url": "https://ajaykamble-0.github.io/data-waster/",
+      "description": "A fast, modern, high-efficiency tool to consume mobile or broadband data with real-time throughput telemetry and live charts.",
       "applicationCategory": "UtilityApplication",
       "operatingSystem": "Any",
       "offers": {
@@ -97,114 +51,303 @@
       },
       "author": {
         "@type": "Person",
-        "name": "HLETRD"
+        "name": "Ajay Kamble",
+        "url": "https://github.com/AjayKamble-0"
       }
     }
   </script>
 </head>
 <body>
-  <div class="container py-2 py-md-4">
-    <div class="p-3 p-md-5 mb-4 bg-body-tertiary rounded-3">
-      <div class="container-fluid py-2 py-md-3">
-        <h1 class="display-5 fw-bold" id="title">Data waster</h1>
-        <p class="col-md-12 fs-4" id="desc">The fastest and most efficient way to waste your valuable mobile data.</p>
-        <hr>
+  <div class="bg-glow" aria-hidden="true">
+    <div class="glow-orb glow-orb-dl"></div>
+    <div class="glow-orb glow-orb-ul"></div>
+  </div>
 
-        <div class="row mb-3">
-          <div class="col-md-6 mb-3 d-flex align-items-center">
-            <div class="d-flex gap-2">
-              <button type="button" class="btn btn-outline-primary active" id="downloadOption" data-active="true">
-                <span id="downloadLabel">Download</span>
-              </button>
-              <button type="button" class="btn btn-outline-success" id="uploadOption" data-active="false">
-                <span id="uploadLabel">Upload</span>
-              </button>
-            </div>
-            <small class="text-muted ms-3" id="toggleHint">Select at least one direction</small>
-          </div>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12h4l3-7 5 14 3-9 2 2h3"></path>
+          </svg>
         </div>
-
-        <div class="row mb-3">
-          <div class="col-md-6 mb-2 mb-md-0">
-            <label for="dataSize" class="form-label" id="sizeLabel">Data size (MB, 0 for infinite):</label>
-            <input type="number" class="form-control" id="dataSize" value="10000" min="0" max="10000000">
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1 id="title">Data Waster</h1>
+            <span class="status-pill" id="statusPill" data-state="idle">
+              <span class="status-dot"></span>
+              <span id="statusBadgeText">Idle</span>
+            </span>
           </div>
-          <div class="col-md-6 mt-1 mt-md-0">
-            <div class="d-flex align-items-center">
-              <label for="threadCount" class="form-label me-2" id="threadLabel">Concurrent connections:</label>
-              <span id="threadValue" class="fw-bold" style="position: relative; top: -4px;"></span>
-            </div>
-            <input type="range" class="form-range" id="threadCount" min="1" max="64" value="16" style="margin-top: 6px;">
-          </div>
+          <p class="brand-subtitle" id="desc">High-efficiency bandwidth consumer with live network telemetry.</p>
         </div>
-
-        <div class="row">
-          <div class="col-12 mb-3">
-            <button class="btn btn-primary btn-lg w-100" type="button" id="startButton">Start</button>
-          </div>
-        </div>
-
-        <div class="row mb-2">
-          <div class="col-12">
-            <div class="progress-stacked" style="height: 8px;">
-              <div class="progress h-100" role="progressbar" aria-label="Download progress" aria-valuemin="0" aria-valuemax="100" style="width: 0%">
-                <div class="progress-bar bg-primary h-100" id="downloadProgress"></div>
-              </div>
-              <div class="progress h-100" role="progressbar" aria-label="Upload progress" aria-valuemin="0" aria-valuemax="100" style="width: 0%">
-                <div class="progress-bar bg-success h-100" id="uploadProgress"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="row mb-4">
-          <div class="col-12 mb-2">
-            <div class="d-flex justify-content-between align-items-center">
-              <div>
-                <span class="value-number" id="totalBytesProcessed">0</span>
-                <span id="totalProgressLabel">MB total</span>
-              </div>
-              <div class="text-end">
-                <span class="value-number" id="totalTransferSpeed">0</span>
-                <span id="totalSpeedLabel">MB/sec</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="d-flex align-items-center">
-              <div class="me-2">
-                <svg width="12" height="12"><rect width="12" height="12" style="fill:#0d6efd" /></svg>
-              </div>
-              <div>
-                <span class="value-number" id="bytesDownloaded">0</span>
-                <span id="downloadProgressLabel">MB downloaded</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6 text-md-end">
-            <div class="d-flex align-items-center justify-content-md-end">
-              <div class="me-2">
-                <svg width="12" height="12"><rect width="12" height="12" style="fill:#198754" /></svg>
-              </div>
-              <div>
-                <span class="value-number" id="bytesUploaded">0</span>
-                <span id="uploadProgressLabel">MB uploaded</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="col-12">
-            <p id="statusMessage" class="text-warning"></p>
-          </div>
-        </div>
-
-        <footer class="pt-3 mt-4 text-body-secondary border-top">
-          Created &amp; maintained by HLETRD
-        </footer>
       </div>
-    </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="chip-btn" id="unitToggle" title="Switch speed unit">
+          <span id="unitLabel">MB/s</span>
+        </button>
+        <button type="button" class="chip-btn" id="langToggle" title="Switch language">
+          <span id="langLabel">EN</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <!-- KPI Metrics Grid -->
+      <section class="kpi-grid" aria-label="Live telemetry metrics">
+        <article class="kpi-card kpi-total">
+          <div class="kpi-head">
+            <span class="kpi-label" id="totalProgressLabel">Total Used</span>
+            <span class="kpi-tag" id="targetTag">10.0 GB</span>
+          </div>
+          <div class="kpi-value-row">
+            <span class="kpi-value" id="totalBytesProcessed">0.00</span>
+            <span class="kpi-unit" id="totalUnit">MB</span>
+          </div>
+          <div class="kpi-sub" id="totalPercentSub">0.0% of target</div>
+        </article>
+
+        <article class="kpi-card kpi-speed">
+          <div class="kpi-head">
+            <span class="kpi-label" id="totalSpeedLabel">Live Speed</span>
+            <span class="kpi-tag kpi-tag-accent" id="speedTierTag">Ready</span>
+          </div>
+          <div class="kpi-value-row">
+            <span class="kpi-value" id="totalTransferSpeed">0.00</span>
+            <span class="kpi-unit" id="speedUnit">MB/s</span>
+          </div>
+          <div class="kpi-sub">
+            <span id="peakLabel">Peak</span>: <span class="mono" id="peakSpeedValue">0.00</span>
+            <span id="peakUnit">MB/s</span>
+          </div>
+        </article>
+
+        <article class="kpi-card kpi-dl">
+          <div class="kpi-head">
+            <span class="kpi-label-with-dot">
+              <span class="legend-dot dot-dl"></span>
+              <span id="downloadProgressLabel">Downloaded</span>
+            </span>
+            <span class="kpi-tag mono" id="dlLiveSpeed">0.00 MB/s</span>
+          </div>
+          <div class="kpi-value-row">
+            <span class="kpi-value" id="bytesDownloaded">0.00</span>
+            <span class="kpi-unit" id="dlUnit">MB</span>
+          </div>
+          <div class="kpi-sub" id="dlShareSub">0% of session</div>
+        </article>
+
+        <article class="kpi-card kpi-ul">
+          <div class="kpi-head">
+            <span class="kpi-label-with-dot">
+              <span class="legend-dot dot-ul"></span>
+              <span id="uploadProgressLabel">Uploaded</span>
+            </span>
+            <span class="kpi-tag mono" id="ulLiveSpeed">0.00 MB/s</span>
+          </div>
+          <div class="kpi-value-row">
+            <span class="kpi-value" id="bytesUploaded">0.00</span>
+            <span class="kpi-unit" id="ulUnit">MB</span>
+          </div>
+          <div class="kpi-sub" id="ulShareSub">0% of session</div>
+        </article>
+      </section>
+
+      <!-- Progress + Live Speed Chart -->
+      <section class="panel chart-panel">
+        <div class="panel-header">
+          <div class="panel-title-group">
+            <h2 class="panel-title" id="throughputHeading">Real-Time Throughput</h2>
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-dot dot-dl"></span><span id="legendDl">Download</span></span>
+              <span class="legend-item"><span class="legend-dot dot-ul"></span><span id="legendUl">Upload</span></span>
+              <span class="legend-item"><span class="legend-dot dot-total"></span><span id="legendTotal">Total</span></span>
+            </div>
+          </div>
+          <div class="progress-summary">
+            <span class="mono" id="progressPercentText">0.0%</span>
+          </div>
+        </div>
+
+        <div class="progress-track" role="progressbar" aria-label="Overall progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+          <div class="progress-seg progress-seg-dl" id="downloadProgress" style="width: 0%"></div>
+          <div class="progress-seg progress-seg-ul" id="uploadProgress" style="width: 0%"></div>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="speedChart" aria-label="Live download and upload speed chart"></canvas>
+          <div class="chart-empty" id="chartEmpty">
+            <span id="chartEmptyText">Press Start to monitor live throughput</span>
+          </div>
+        </div>
+
+        <div class="telemetry-strip">
+          <div class="tele-item">
+            <span class="tele-label" id="elapsedLabel">Elapsed</span>
+            <span class="tele-value mono" id="elapsedValue">00:00</span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label" id="etaLabel">ETA</span>
+            <span class="tele-value mono" id="etaValue">--:--</span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label" id="avgSpeedLabel">Avg Speed</span>
+            <span class="tele-value mono" id="avgSpeedValue">0.00 MB/s</span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label" id="streamsLabel">Streams</span>
+            <span class="tele-value mono" id="streamsValue">0 / 0</span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label" id="requestsLabel">Requests</span>
+            <span class="tele-value mono" id="requestsValue">0</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Controls Panel -->
+      <section class="panel controls-panel" aria-label="Transfer controls">
+        <div class="controls-grid">
+          <!-- Direction toggles -->
+          <div class="control-block control-direction">
+            <div class="control-label-row">
+              <span class="control-label" id="directionLabel">Traffic Direction</span>
+              <span class="control-hint" id="toggleHint">Select at least one direction</span>
+            </div>
+            <div class="mode-toggle-group">
+              <button type="button" class="mode-btn mode-dl active" id="downloadOption" data-active="true" aria-pressed="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12"></path>
+                  <path d="m7 10 5 5 5-5"></path>
+                  <path d="M5 20h14"></path>
+                </svg>
+                <span class="mode-meta">
+                  <span class="mode-name" id="downloadLabel">Download</span>
+                  <span class="mode-desc" id="downloadSub">High-entropy 100 MB stream</span>
+                </span>
+                <span class="mode-check" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="mode-btn mode-ul" id="uploadOption" data-active="false" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 19V7"></path>
+                  <path d="m7 12 5-5 5 5"></path>
+                  <path d="M5 4h14"></path>
+                </svg>
+                <span class="mode-meta">
+                  <span class="mode-name" id="uploadLabel">Upload</span>
+                  <span class="mode-desc" id="uploadSub">Random header &amp; query burst</span>
+                </span>
+                <span class="mode-check" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Target size -->
+          <div class="control-block">
+            <div class="control-label-row">
+              <label for="dataSize" class="control-label" id="sizeLabel">Data Size (MB, 0 = ∞)</label>
+              <span class="control-hint mono" id="sizeHumanHint">= 9.77 GB</span>
+            </div>
+            <div class="input-with-suffix">
+              <input type="number" class="text-input mono" id="dataSize" value="10000" min="0" max="10000000" step="100" inputmode="numeric">
+              <span class="input-suffix">MB</span>
+            </div>
+            <div class="preset-row" id="sizePresets" aria-label="Quick data size presets">
+              <button type="button" class="preset-chip" data-size="100">100 MB</button>
+              <button type="button" class="preset-chip" data-size="500">500 MB</button>
+              <button type="button" class="preset-chip" data-size="1024">1 GB</button>
+              <button type="button" class="preset-chip" data-size="5120">5 GB</button>
+              <button type="button" class="preset-chip" data-size="10000">10 GB</button>
+              <button type="button" class="preset-chip" data-size="51200">50 GB</button>
+              <button type="button" class="preset-chip preset-inf" data-size="0">∞</button>
+            </div>
+          </div>
+
+          <!-- Concurrency -->
+          <div class="control-block">
+            <div class="control-label-row">
+              <label for="threadCount" class="control-label" id="threadLabel">Concurrent Connections</label>
+              <span class="thread-readout">
+                <span class="mono" id="threadValue">16</span>
+                <span class="tier-badge" id="threadTier">Balanced</span>
+              </span>
+            </div>
+            <div class="slider-wrap">
+              <input type="range" class="range-slider" id="threadCount" min="1" max="64" value="16">
+            </div>
+            <div class="preset-row" id="threadPresets" aria-label="Quick connection presets">
+              <button type="button" class="preset-chip" data-threads="4">4</button>
+              <button type="button" class="preset-chip" data-threads="8">8</button>
+              <button type="button" class="preset-chip" data-threads="16">16</button>
+              <button type="button" class="preset-chip" data-threads="32">32</button>
+              <button type="button" class="preset-chip" data-threads="64">64</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Options & Primary Action -->
+        <div class="action-bar">
+          <div class="utility-controls">
+            <button type="button" class="toggle-pill" id="wakeLockToggle" aria-pressed="false" title="Keep screen awake while running">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+              <span id="wakeLockLabel">Keep Awake</span>
+            </button>
+
+            <button type="button" class="toggle-pill" id="resetButton" title="Reset counters and chart">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+                <path d="M3 3v5h5"></path>
+              </svg>
+              <span id="resetLabel">Reset</span>
+            </button>
+          </div>
+
+          <button type="button" class="cta-btn" id="startButton">
+            <span class="cta-icon" id="ctaIcon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="6 4 20 12 6 20 6 4"></polygon>
+              </svg>
+            </span>
+            <span id="startButtonText">Start</span>
+            <span class="kbd-hint" aria-hidden="true">Space</span>
+          </button>
+        </div>
+
+        <!-- Status Message Banner -->
+        <div class="status-banner" id="statusBanner" data-tone="info" role="status" aria-live="polite" hidden>
+          <span class="status-banner-dot" aria-hidden="true"></span>
+          <span id="statusMessage"></span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-left">
+        <span id="footerCreditPrefix">Created &amp; maintained by</span>
+        <a href="https://github.com/AjayKamble-0" target="_blank" rel="noopener noreferrer" class="footer-link">Ajay Kamble</a>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/AjayKamble-0/data-waster" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <span class="footer-sep">·</span>
+        <span class="footer-note">MIT License</span>
+      </div>
+    </footer>
   </div>
 </body>
 </html>
